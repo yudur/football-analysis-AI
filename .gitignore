@@ -1,0 +1,10 @@
+venv/*
+
+models/*
+!models/.gitkeep
+
+input_videos/*
+!input_videos/.gitkeep
+
+runs/*
+!runs/.gitkeep
